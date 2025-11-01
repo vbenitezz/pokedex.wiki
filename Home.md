@@ -8,7 +8,9 @@
 <img width="1038" height="441" alt="image" src="https://github.com/user-attachments/assets/3796b978-10c2-4e40-86e0-37cead702f3f" />
 
 ### Ruta 1:
-
+<img width="1014" height="409" alt="image" src="https://github.com/user-attachments/assets/82210274-564b-4249-919d-b0429a82f17e" />
 
 ### Ruta 2:
+<img width="595" height="423" alt="image" src="https://github.com/user-attachments/assets/28d51648-f3d8-48c4-8e05-b773145f6783" />
+
 
